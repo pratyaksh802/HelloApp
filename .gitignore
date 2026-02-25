@@ -1,5 +1,8 @@
 ### IntelliJ IDEA ###
+<<<<<<< HEAD
 .idea/
+=======
+>>>>>>> 1b611dc85625fa11a8b85d18fa943b7aeb1baafe
 out/
 !**/src/main/**/out/
 !**/src/test/**/out/
